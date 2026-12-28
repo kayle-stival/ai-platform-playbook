@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/.env)",
+      "Bash(terraform apply*)",
+      "Bash(terraform * apply*)"
+    ]
+  },
+  "hooks": {
+    "InstructionsLoaded": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ cat; echo; } >> \"$CLAUDE_PROJECT_DIR/.claude/instructions.log\""
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/.env)",
+      "Bash(terraform apply*)",
+      "Bash(terraform * apply*)"
+    ]
+  }
+}
