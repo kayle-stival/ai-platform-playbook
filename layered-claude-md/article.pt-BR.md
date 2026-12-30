@@ -5,9 +5,9 @@ seo_description: "Divida o CLAUDE.md por pasta: o que o Claude Code carrega na a
 lang: pt-BR
 version: 3.5
 updated: 2026-12-28
-status: draft
-article_url:
-post_url:
+status: published
+article_url: https://www.linkedin.com/pulse/claudemd-em-camadas-como-organizar-regras-do-claude-stival-vieira-0sr6f
+post_url: https://www.linkedin.com/posts/kaylestival_claudemd-em-camadas-activity-7544006518107480065-GTTU
 ---
 
 # CLAUDE.md em camadas: como organizar as regras do Claude Code por pasta

@@ -3,7 +3,7 @@ title: "Três prompts para dividir o CLAUDE.md por pasta"
 lang: pt-BR
 version: 2.3
 updated: 2026-12-28
-status: draft
+status: published
 ---
 
 # Três prompts para dividir o CLAUDE.md por pasta
