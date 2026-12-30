@@ -16,7 +16,7 @@ Folder names, scripts and index pages are in English. Articles start in Brazilia
 
 ## Author
 
-Kayle Stival, platform and AI engineering.
+[Kayle Stival](https://www.linkedin.com/in/kaylestival), Platform Engineer. AI agents applied to DevOps, SRE and cloud architecture (AWS, OCI).
 
 ## License
 
